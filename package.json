@@ -1,0 +1,18 @@
+{
+  "name": "deck-turn-lab",
+  "version": "7.5.1",
+  "description": "Deck turn layout",
+  "license": "MIT",
+  "main": "index.js",
+  "scripts": {"test": "node --test"},
+  "dependencies": {
+    "@turf/centroid": "7.5.1",
+    "@turf/clone": "7.5.1",
+    "@turf/helpers": "7.5.1",
+    "@turf/invariant": "7.5.1",
+    "@turf/meta": "7.5.1",
+    "@turf/rhumb-bearing": "7.5.1",
+    "@turf/rhumb-destination": "7.5.1",
+    "@turf/rhumb-distance": "7.5.1"
+  }
+}
